@@ -1,0 +1,21 @@
+{
+  "name": "whatsapp-manager",
+  "version": "1.0.0",
+  "description": "Professional WhatsApp Management System with Multi-Device Support",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "start": "cd backend && npm start"
+  },
+  "keywords": ["whatsapp", "baileys", "react", "nodejs", "dashboard"],
+  "author": "WhatsApp Manager Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
+
